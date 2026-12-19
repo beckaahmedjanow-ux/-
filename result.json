@@ -1,0 +1,19 @@
+{
+    "status_counts": {
+        "Scheduled": 8,
+        "Completed": 8,
+        "Canceled": 14
+    },
+    "top_doctor": {
+        "name": "Dr. Johnson",
+        "total_completed_cost": 547
+    },
+    "top_patient": {
+        "name": "Jere",
+        "total_completed_cost": 255
+    },
+    "cheapest_department": {
+        "department": "Cardiology",
+        "average_cost": 119.0
+    }
+}
